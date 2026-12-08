@@ -786,6 +786,6 @@ The lab should provide enough operational evidence to explain:
 - How networking, security, credentials, and database privileges affect CDC
 - How the architecture extends to AWS and GCP
 
-Interview-level summary (updated October 2026):
+Project summary (updated October 2026):
 
 > I built a cross-cloud lab that replicates Oracle AI Database 26ai on OCI into SQL Server 2022 on Azure through a dedicated GoldenGate 26ai hub. I set up the OCI-Azure IPsec/IKEv2 VPN with BGP, tracked down a pre-shared-key mismatch, worked through GoldenGate install and lifecycle failures, and diagnosed an FRA exhaustion that stalled redo archiving. I verified one-way INSERT, UPDATE and DELETE apply; sanitized target-side logs will be published after the rerun. AWS and Google Cloud PostgreSQL are planned, not built.
